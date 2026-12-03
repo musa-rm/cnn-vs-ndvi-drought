@@ -1,0 +1,39 @@
+pass 1: NDVI climatology
+  2019 read
+  2020 read
+  2021 read
+  2022 read
+  2023 read
+  2024 read
+  2025 read
+
+pass 2: tiling
+  2019:  2963 tiles kept of 3572 candidates
+  2020:  2825 tiles kept of 3572 candidates
+  2021:  2874 tiles kept of 3572 candidates
+  2022:  2866 tiles kept of 3572 candidates
+  2023:  2806 tiles kept of 3572 candidates
+  2024:  2859 tiles kept of 3572 candidates
+  2025:  2939 tiles kept of 3572 candidates
+
+year         n    min z      p25   median      p75    max z
+2019      2963    -1.29     0.29     0.70     1.22     2.25
+2020      2825     0.57     1.81     2.13     2.47     3.84
+2021      2874    -1.78    -0.15     0.14     0.44     1.72
+2022      2866    -1.75     0.87     1.25     1.88     4.65
+2023      2806    -0.32     0.49     0.73     1.04     2.12
+2024      2859    -2.98     1.97     2.53     2.91     4.34
+2025      2939    -1.31     1.15     1.50     1.79     2.82
+all      20132    -2.98     0.49     1.20     1.99     4.65
+
+spread of z WITHIN each year (what a per-year model must explain):
+  2019  sd = 0.63
+  2020  sd = 0.58
+  2021  sd = 0.52
+  2022  sd = 1.16
+  2023  sd = 0.41
+  2024  sd = 1.13
+  2025  sd = 0.59
+  pooled sd = 1.05
+
+Saved drought_tiles.mat (20132 tiles)

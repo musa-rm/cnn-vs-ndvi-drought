@@ -1,0 +1,29 @@
+NDVI / VCI sanity after the fix
+  any NaN in FEAT?        0
+  NDVI range   0.033 .. 0.887
+  VCI  range   0.0 .. 100.0   (should sit inside 0..100)
+  VCI below 0: 0 tiles (0.0%)
+  corr(NDVI, VCI) = 0.405  (a monotone per-pixel rescaling;
+                          strongly negative or near zero = still broken)
+
+HELD-OUT YEARS [2021 2024]   (5733 test tiles)
+model                        R2     RMSE  Spearman    pred sd
+predict train mean       -0.004    1.387       NaN      0.000
+NDVI (linear)             0.016    1.373     0.157      0.136
+VCI (linear)             -0.077    1.436    -0.445      0.103
+Random forest            -0.048    1.417    -0.080      0.269
+(actual z)                                              1.384
+
+Read "pred sd" against the actual sd. A model whose predictions
+barely vary has not learned anything; one that varies but scores
+R2 ~ 0 has learned something wrong. These are different failures.
+
+WITHIN-YEAR ranking (Spearman)
+model                       2021      2024
+NDVI (linear)              0.462     0.619
+VCI (linear)               0.177    -0.265
+Random forest              0.197     0.178
+
+Compare VCI here against its pre-fix values of 0.037 and 0.203.
+
+Saved results_baselines.mat

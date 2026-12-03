@@ -1,0 +1,19 @@
+# Data — regenerate with code/s01_export.js
+data/
+*.tif
+*.tiff
+
+# Large intermediates
+drought_tiles.mat
+cnn_regress.mat
+results_regression.mat
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

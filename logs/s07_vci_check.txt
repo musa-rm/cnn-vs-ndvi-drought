@@ -1,0 +1,20 @@
+year   mean VCI      %>95       %<5 corr(nd,vci)   rho(vci,z)
+2019       41.9      0.0%      0.1%     0.233        0.087
+2020       37.5      0.2%      2.4%     0.342       -0.009
+2021       41.4      0.0%      0.3%     0.661       -0.177
+2022       54.4      0.1%      0.2%     0.645       -0.359
+2023       56.5      0.3%      0.6%     0.275       -0.045
+2024       61.5      0.1%      0.0%     0.028        0.265
+2025       55.2      0.2%      0.3%     0.272        0.094
+
+Reading this table:
+  - A year with a high mean VCI and many tiles above 95 is a year
+    that largely DEFINES the per-pixel maximum. VCI cannot rank
+    cells in such a year because most of them are pinned at the top.
+  - corr(ndvi, vci) well below 1 shows how much the per-pixel
+    rescaling reorders cells relative to raw NDVI.
+  - rho(vci, z) is the direct measure: VCI against the target,
+    within that season, no model fitted.
+
+Season in which each tile reaches its own maximum NDVI:
+  (tile counts differ by year; skipping this check)
